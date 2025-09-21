@@ -13,14 +13,14 @@ const Footer = () => {
           {/* Brand & Logo */}
           <div className="md:col-span-1">
             <div className="flex items-center space-x-3 mb-4">
-              <img src={banyuLogo} alt="DC surf shop" className="h-10 w-10" />
+              <img src={banyuLogo} alt="BALI SURF GARAGE SURF SHOP" className="h-10 w-10" />
               <div>
-                <h3 className="font-serif text-xl font-bold">DC SURF SHOP</h3>
+                <h3 className="font-serif text-xl font-bold">BALI SURF GARAGE SURF SHOP</h3>
                 <p className="text-sm opacity-80">SURF SHOP</p>
               </div>
             </div>
             <p className="text-sm opacity-80 mb-4">
-              Surfboards, rentals, and lessons in Kuta, Lombok.
+              Surfboards, rentals, lessons & delivery across all Indonesian islands.
             </p>
             
           </div>
@@ -37,7 +37,7 @@ const Footer = () => {
               
               <li>
                 <a 
-                  href="https://wa.me/6287862300023?text=Hello%20DC%20surf%20shop%2C%20I%20need%20ding%20repair%20for%20my%20board."
+                  href="https://wa.me/6285923473772?text=Hello%20BALI%20SURF%20GARAGE%20SURF%20SHOP%2C%20I%20need%20ding%20repair%20for%20my%20board."
                   className="text-sm opacity-80 hover:opacity-100 hover:text-ocean-light transition-colors"
                 >
                   Ding Repairs
@@ -53,20 +53,20 @@ const Footer = () => {
               <li className="flex items-start space-x-2 text-sm">
                 <MapPin className="h-4 w-4 mt-0.5 flex-shrink-0" />
                 <span className="opacity-80">
-                  <a href="https://www.google.com/maps/search/?api=1&query=DC%20surf%20shop%20Kuta%20Lombok" target="_blank" rel="noreferrer" className="hover:underline">
-                    DC surf shop<br />
-                    Jl. Raya Kuta, Kuta, Kec. Pujut<br />
-                    Kabupaten Lombok Tengah, Nusa Tenggara Bar. 83573
+                  <a href="https://www.google.com/maps/search/?api=1&query=BALI%20SURF%20GARAGE%20SURF%20SHOP%2C%20Jl.%20Merdeka%20Raya%20II%20No.5%2C%20Kuta%2C%20Kec.%20Kuta%2C%20Kabupaten%20Badung%2C%20Bali%2080361%2C%20Indon%C3%A9sie" target="_blank" rel="noreferrer" className="hover:underline">
+                    BALI SURF GARAGE SURF SHOP<br />
+                    Jl. Merdeka Raya II No.5, Kuta, Kec. Kuta,<br />
+                    Kabupaten Badung, Bali 80361, Indonésie
                   </a>
                 </span>
               </li>
               <li className="flex items-center space-x-2 text-sm">
                 <Phone className="h-4 w-4 flex-shrink-0" />
                 <a 
-                  href="https://wa.me/6287862300023"
+                  href="https://wa.me/6285923473772"
                   className="opacity-80 hover:opacity-100 hover:text-ocean-light transition-colors"
                 >
-                  WhatsApp: 087862300023
+                  WhatsApp: +62 859-2347-3772
                 </a>
               </li>
               <li className="flex items-center space-x-2 text-sm">
@@ -94,7 +94,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="border-t border-wood-medium mt-8 pt-6 flex flex-col md:flex-row justify-between items-center">
           <p className="text-sm opacity-60">
-            © {currentYear} DC surf shop. All rights reserved.
+            © {currentYear} BALI SURF GARAGE SURF SHOP. All rights reserved.
           </p>
           <div className="flex space-x-4 mt-4 md:mt-0">
             <Link to="/privacy" className="text-sm opacity-60 hover:opacity-80 transition-colors">

@@ -10,10 +10,10 @@
     "additionalCost": "$150"
   },
   {
-    "id": "lombok-sunset",
-    "name": "Lombok Sunset",
+    "id": "bali-sunset",
+    "name": "Bali Sunset",
     "technique": "Acrylic Paint & Resin Tint",
-    "description": "Stunning sunset scene capturing the magic of Lombok's evening light",
+    "description": "Stunning sunset scene capturing the magic of Bali's evening light",
     "image": "/api/placeholder/500/600",
     "colors": ["Orange", "Pink", "Purple", "Yellow"],
     "timeToComplete": "3-5 days",

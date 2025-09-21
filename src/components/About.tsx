@@ -20,8 +20,8 @@ const About = () => {
     },
     {
       icon: Award,
-      title: 'Lombok\'s Craft',
-      description: 'Proudly rooted in Lombok, pioneering custom surfboard craftsmanship in Nusa Tenggara Barat.'
+      title: 'Bali\'s Craft',
+      description: 'Proudly rooted in Bali, pioneering custom surfboard craftsmanship in Indonesia.'
     }
   ];
 
@@ -36,8 +36,8 @@ const About = () => {
             </h2>
             <div className="w-24 h-1 bg-ocean-medium mx-auto mb-6"></div>
             <p className="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-              From Kuta, Lombok to the hands of master craftsmen, 
-              DC surf shop represents the fusion of tradition and innovation in surfboard and fin shaping.
+              From Kuta, Bali to the hands of master craftsmen, 
+              BALI SURF GARAGE SURF SHOP represents the fusion of tradition and innovation in surfboard and fin shaping.
             </p>
           </div>
 
@@ -48,17 +48,17 @@ const About = () => {
                 Where Tradition Meets Innovation
               </h3>
               <p className="text-muted-foreground leading-relaxed">
-                Born in Lombok, DC surf shop emerged from a simple yet profound vision: 
+                Born in Bali, BALI SURF GARAGE SURF SHOP emerged from a simple yet profound vision: 
                 to create world-class surfboards and fins that honor Indonesian craftsmanship while embracing modern design principles.
               </p>
               <p className="text-muted-foreground leading-relaxed">
                 Our master shapers combine decades of woodworking tradition with cutting-edge surfboard and fin technology, 
-                creating equipment that is not just functional, but works of art that tell the story of Lombok's 
+                creating equipment that is not just functional, but works of art that tell the story of Bali's 
                 rich cultural heritage and incredible waves.
               </p>
               <p className="text-muted-foreground leading-relaxed">
                 Every board and fin that leaves our workshop carries the spirit of Indonesian craftsmanship 
-                and the soul of Lombok's legendary surf breaks.
+                and the soul of Bali's legendary surf breaks.
               </p>
             </div>
 
@@ -66,7 +66,7 @@ const About = () => {
             <div className="relative">
               <img 
                 src="/images/about.jpg" 
-                alt="DC surf shop workshop in Kuta, Lombok"
+                alt="BALI SURF GARAGE SURF SHOP workshop in Kuta, Bali"
                 className="rounded-lg wood-shadow w-full"
               />
               <div className="absolute inset-0 rounded-lg ring-1 ring-wood-medium opacity-20"></div>

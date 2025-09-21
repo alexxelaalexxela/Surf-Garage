@@ -13,7 +13,7 @@ const Contact = () => {
           <div className="text-center mb-16">
             <h1 className="font-serif text-4xl md:text-5xl font-bold mb-6">Contact Us</h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Get in touch with DC surf shop — rentals, lessons, and boards in Kuta, Lombok.
+              Get in touch with BALI SURF GARAGE SURF SHOP — rentals, lessons, and boards in Bali. We deliver to all Indonesian islands.
             </p>
           </div>
 
@@ -25,9 +25,9 @@ const Contact = () => {
                 <div>
                   <h3 className="font-serif text-xl font-semibold mb-2">Visit Our Shop</h3>
                   <p className="text-muted-foreground">
-                    DC surf shop<br />
-                    Jl. Raya Kuta, Kuta, Kec. Pujut<br />
-                    Kabupaten Lombok Tengah, Nusa Tenggara Bar. 83573
+                    BALI SURF GARAGE SURF SHOP<br />
+                    Jl. Merdeka Raya II No.5, Kuta, Kec. Kuta,<br />
+                    Kabupaten Badung, Bali 80361, Indonésie
                   </p>
                 </div>
               </div>
@@ -37,9 +37,9 @@ const Contact = () => {
                 <div>
                   <h3 className="font-serif text-xl font-semibold mb-2">WhatsApp</h3>
                   <Button asChild variant="outline" className="mb-2">
-                    <a href="https://wa.me/6287862300023">
+                    <a href="https://wa.me/6285923473772">
                       <MessageCircle className="w-4 h-4 mr-2" />
-                      087862300023
+                      +62 859-2347-3772
                     </a>
                   </Button>
                 </div>
@@ -61,11 +61,11 @@ const Contact = () => {
 
             {/* Map */}
             <div className="bg-sand-light rounded-lg p-6">
-              <h3 className="font-serif text-xl font-semibold mb-4">Find Us at DC surf shop</h3>
+              <h3 className="font-serif text-xl font-semibold mb-4">Find Us at BALI SURF GARAGE SURF SHOP</h3>
               <div className="aspect-video rounded-md overflow-hidden">
                 <iframe
-                  title="DC surf shop Kuta Lombok Location"
-                  src="https://www.google.com/maps?q=DC%20surf%20shop%20Kuta%20Lombok&z=15&output=embed"
+                  title="BALI SURF GARAGE SURF SHOP Location"
+                  src="https://www.google.com/maps?q=BALI%20SURF%20GARAGE%20SURF%20SHOP%2C%20Jl.%20Merdeka%20Raya%20II%20No.5%2C%20Kuta%2C%20Kec.%20Kuta%2C%20Kabupaten%20Badung%2C%20Bali%2080361%2C%20Indon%C3%A9sie&z=15&output=embed"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
@@ -75,7 +75,7 @@ const Contact = () => {
               </div>
               <div className="mt-4">
                 <a
-                  href="https://www.google.com/maps/search/?api=1&query=DC%20surf%20shop%20Kuta%20Lombok"
+                  href="https://www.google.com/maps/search/?api=1&query=BALI%20SURF%20GARAGE%20SURF%20SHOP%2C%20Jl.%20Merdeka%20Raya%20II%20No.5%2C%20Kuta%2C%20Kec.%20Kuta%2C%20Kabupaten%20Badung%2C%20Bali%2080361%2C%20Indon%C3%A9sie"
                   target="_blank"
                   rel="noreferrer"
                   className="text-primary underline"

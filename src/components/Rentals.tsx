@@ -39,7 +39,7 @@ const Rentals = () => {
 
           <div className="text-center mt-10">
             <Button asChild size="lg">
-              <a href="https://wa.me/6287862300023?text=Hello%20DC%20surf%20shop%2C%20I'd%20like%20to%20rent%20a%20board%20(please%20share%20availability).">
+              <a href="https://wa.me/6285923473772?text=Hello%20BALI%20SURF%20GARAGE%20SURF%20SHOP%2C%20I'd%20like%20to%20rent%20a%20board%20(please%20share%20availability%20and%20delivery%20options).">
                 Book a Rental
                 <ArrowRight className="w-4 h-4 ml-2" />
               </a>

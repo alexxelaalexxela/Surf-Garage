@@ -12,7 +12,7 @@
   {
     "id": "shipping-international",
     "question": "Do you ship internationally?",
-    "answer": "Yes, we can arrange international shipping for custom boards. Shipping costs and delivery times vary by destination. We work with reliable freight partners to ensure your board arrives safely. Contact us for a shipping quote."
+    "answer": "Yes, and we also offer delivery across all Indonesian islands. International shipping costs and delivery times vary by destination. We work with reliable freight partners to ensure your board arrives safely. Contact us for a shipping quote."
   },
   {
     "id": "board-art-cost",
@@ -27,7 +27,7 @@
   {
     "id": "surf-lessons-level",
     "question": "What surf levels do you cater to?",
-    "answer": "We offer lessons for all levels, from complete beginners to advanced surfers looking to improve specific techniques. Our instructors are ISA certified and locals who know Lombok's waves intimately."
+    "answer": "We offer lessons for all levels, from complete beginners to advanced surfers looking to improve specific techniques. Our instructors are ISA certified and locals who know Bali's waves intimately."
   },
   {
     "id": "rental-duration",

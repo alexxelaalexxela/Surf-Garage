@@ -52,7 +52,7 @@ const CustomBoardModal = ({ isOpen, onClose }: CustomBoardModalProps) => {
 
   const generateEmailBody = () => {
     return encodeURIComponent(`
-DC surf shop Custom Board Request
+BALI SURF GARAGE SURF SHOP Custom Board Request
 
 Personal Information:
 - Name: ${formData.name}
@@ -85,7 +85,7 @@ ${formData.name}
   };
 
   const generateWhatsAppMessage = () => {
-    return encodeURIComponent(`Hello DC surf shop! I'd like to order a custom board:
+    return encodeURIComponent(`Hello BALI SURF GARAGE SURF SHOP! I'd like to order a custom board:
 
 📋 Personal Info:
 Name: ${formData.name}
@@ -140,7 +140,7 @@ Please send me a quote and timeline!`);
       return;
     }
     
-    const mailtoUrl = `mailto:?subject=${encodeURIComponent('DC surf shop Custom Board Request')}&body=${generateEmailBody()}`;
+    const mailtoUrl = `mailto:?subject=${encodeURIComponent('BALI SURF GARAGE SURF SHOP Custom Board Request')}&body=${generateEmailBody()}`;
     window.location.href = mailtoUrl;
     handleSaveLocally();
   };
@@ -155,7 +155,7 @@ Please send me a quote and timeline!`);
       return;
     }
     
-    const whatsappUrl = `https://wa.me/6287862300023?text=${generateWhatsAppMessage()}`;
+    const whatsappUrl = `https://wa.me/6285923473772?text=${generateWhatsAppMessage()}`;
     window.open(whatsappUrl, '_blank');
     handleSaveLocally();
   };

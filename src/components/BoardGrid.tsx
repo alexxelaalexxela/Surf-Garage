@@ -203,7 +203,7 @@ const BoardGrid = () => {
               <div className="flex gap-4 mt-6">
                 <Button 
                   className="flex-1 ocean-gradient text-white"
-                  onClick={() => window.open(`https://wa.me/6287862300023?text=${encodeURIComponent(`Hello DC surf shop, I'm interested in the ${selectedBoard.name} board. Please send me more information.`)}`, '_blank')}
+                  onClick={() => window.open(`https://wa.me/6285923473772?text=${encodeURIComponent(`Hello BALI SURF GARAGE SURF SHOP, I'm interested in the ${selectedBoard.name} board. Please send me more information and delivery options.`)}`, '_blank')}
                 >
                   Order This Board
                 </Button>

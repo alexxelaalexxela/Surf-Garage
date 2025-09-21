@@ -85,7 +85,7 @@ const Custom = () => {
 
   const composeWhatsAppMessage = () => {
     const lines = [
-      'DC surf shop Custom Surfboard Request',
+      'BALI SURF GARAGE SURF SHOP Custom Surfboard Request',
       '',
       'Personal Information:',
       `- Name: ${formData.name}`,
@@ -129,7 +129,7 @@ const Custom = () => {
   const handleSubmitWhatsApp = () => {
     if (!formData.name) return;
     const msg = composeWhatsAppMessage();
-    const url = `https://wa.me/6287862300023?text=${msg}`;
+    const url = `https://wa.me/6285923473772?text=${msg}`;
     window.open(url, '_blank');
   };
 
@@ -156,7 +156,7 @@ const Custom = () => {
               <li>Pay the deposit to start your build.</li>
               <li>We will let you know when your surfboard is ready.</li>
             </ol>
-            <p className="mt-4 text-sm text-muted-foreground">Free in-store pickup available. Shipping is available for an additional cost.</p>
+            <p className="mt-4 text-sm text-muted-foreground">Free in-store pickup available. Delivery available across all Indonesian islands.</p>
           </section>
 
           {/* SURFBOARD ORDER FORM */}
